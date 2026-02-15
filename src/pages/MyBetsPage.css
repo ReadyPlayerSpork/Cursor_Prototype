@@ -1,0 +1,87 @@
+.my-bets-page {
+  padding-top: 16px;
+  padding-bottom: 32px;
+}
+
+.my-bets-title {
+  font-size: 1.5rem;
+  font-weight: 800;
+  margin: 0 0 4px;
+}
+
+.my-bets-desc {
+  font-size: 0.95rem;
+  color: var(--ck-text-muted);
+  margin: 0 0 24px;
+}
+
+.empty-state-bets {
+  padding: 40px 24px;
+  text-align: center;
+  background: var(--ck-bg-card);
+  border-radius: var(--radius-lg);
+  color: var(--ck-text-muted);
+  border: 1px solid var(--ck-border);
+}
+
+.bets-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.bet-card {
+  background: var(--ck-bg-card);
+  border-radius: var(--radius-md);
+  padding: 16px;
+  margin-bottom: 10px;
+  border: 1px solid var(--ck-border);
+}
+
+.bet-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.bet-game {
+  font-weight: 700;
+  font-size: 1rem;
+}
+
+.bet-result {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  padding: 4px 10px;
+  border-radius: var(--radius-full);
+}
+
+.badge-won {
+  background: rgba(34, 197, 94, 0.25);
+  color: var(--ck-success);
+}
+
+.badge-lost {
+  background: rgba(239, 68, 68, 0.25);
+  color: var(--ck-error);
+}
+
+.badge-pending {
+  background: rgba(245, 158, 11, 0.25);
+  color: var(--ck-warning);
+}
+
+.bet-pick {
+  font-size: 0.9rem;
+  color: var(--ck-text-muted);
+  margin: 0 0 4px;
+}
+
+.bet-meta {
+  font-size: 0.8rem;
+  color: var(--ck-text-dim);
+  margin: 0;
+}

@@ -1,0 +1,212 @@
+.prodict-page {
+  padding-bottom: 32px;
+}
+
+.prodict-game-card {
+  background: var(--ck-bg-card);
+  border-radius: var(--radius-lg);
+  padding: 20px;
+  margin-bottom: 20px;
+  border: 1px solid var(--ck-border);
+}
+
+.prodict-matchup {
+  font-size: 1.35rem;
+  font-weight: 800;
+  margin: 0 0 4px;
+}
+
+.prodict-meta {
+  font-size: 0.9rem;
+  color: var(--ck-text-muted);
+  margin: 0 0 12px;
+}
+
+.prodict-live-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.prodict-score {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--ck-gold);
+}
+
+.prodict-game-actions {
+  display: flex;
+  gap: 16px;
+}
+
+.prodict-btn {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--ck-primary);
+  background: none;
+  border: none;
+  padding: 4px 0;
+  min-height: auto;
+}
+
+.prodict-link {
+  font-size: 0.9rem;
+  color: var(--ck-text-muted);
+}
+
+.prodict-balance-section {
+  background: linear-gradient(135deg, var(--ck-bg-card) 0%, var(--ck-bg-elevated) 100%);
+  border-radius: var(--radius-lg);
+  padding: 20px;
+  margin-bottom: 20px;
+  border: 1px solid var(--ck-border);
+}
+
+.prodict-balance-label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--ck-text-muted);
+  margin: 0 0 8px;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.prodict-balance-value {
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--ck-gold);
+  margin-bottom: 4px;
+}
+
+.prodict-balance-detail {
+  font-size: 0.85rem;
+  color: var(--ck-text-muted);
+  margin: 0;
+}
+
+.prodict-strikes-section {
+  margin-bottom: 24px;
+  padding: 12px 0;
+}
+
+.prodict-strikes-label {
+  font-size: 0.9rem;
+  color: var(--ck-text-muted);
+  margin-right: 8px;
+}
+
+.prodict-strikes-visual {
+  display: inline-flex;
+  gap: 4px;
+  font-size: 1.25rem;
+}
+
+.strike-used {
+  opacity: 1;
+}
+
+.strike-available {
+  opacity: 0.35;
+}
+
+.prodict-strike-warning {
+  display: block;
+  margin: 10px 0 0;
+  padding: 10px 14px;
+  background: rgba(245, 158, 11, 0.2);
+  border: 1px solid var(--ck-warning);
+  border-radius: var(--radius-md);
+  color: var(--ck-warning);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.prodict-categories-title {
+  font-size: 1.125rem;
+  font-weight: 700;
+  margin: 0 0 12px;
+}
+
+.prodict-accordion {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.prodict-accordion-item {
+  background: var(--ck-bg-card);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--ck-border);
+  overflow: hidden;
+}
+
+.prodict-accordion-head {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px;
+  font-size: 1rem;
+  font-weight: 700;
+  background: none;
+  border: none;
+  color: var(--ck-text);
+  font-family: var(--font-main);
+  text-align: left;
+  gap: 8px;
+}
+
+.accordion-chevron {
+  font-size: 0.75rem;
+  color: var(--ck-text-muted);
+}
+
+.premium-badge {
+  font-size: 0.7rem;
+  padding: 2px 8px;
+  background: var(--ck-gold);
+  color: var(--ck-bg);
+  border-radius: var(--radius-full);
+  font-weight: 600;
+}
+
+.prodict-accordion-body {
+  padding: 0 16px 16px;
+  border-top: 1px solid var(--ck-border);
+}
+
+.accordion-helper {
+  font-size: 0.85rem;
+  color: var(--ck-text-muted);
+  margin: 12px 0 12px;
+}
+
+.accordion-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.accordion-option {
+  padding: 10px 16px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--ck-border);
+  background: var(--ck-bg);
+  color: var(--ck-text);
+  min-height: auto;
+  transition: border-color 0.15s, background 0.15s;
+}
+
+.accordion-option:active {
+  border-color: var(--ck-primary);
+  background: rgba(225, 29, 72, 0.1);
+}
+
+.premium-upsell {
+  font-size: 0.9rem;
+  color: var(--ck-text-muted);
+  margin: 12px 0;
+}

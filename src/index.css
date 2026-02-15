@@ -1,0 +1,117 @@
+/* ChatKings Design System - Mobile-first */
+:root {
+  /* Brand */
+  --ck-primary: #e11d48;
+  --ck-primary-dark: #be123c;
+  --ck-gold: #f59e0b;
+  --ck-gold-light: #fcd34d;
+  
+  /* Live / Success */
+  --ck-live: #22c55e;
+  --ck-success: #16a34a;
+  
+  /* Warnings & Errors */
+  --ck-warning: #f59e0b;
+  --ck-error: #dc2626;
+  --ck-strike: #ef4444;
+  
+  /* Neutrals */
+  --ck-bg: #0f172a;
+  --ck-bg-card: #1e293b;
+  --ck-bg-elevated: #334155;
+  --ck-border: #475569;
+  --ck-text: #f8fafc;
+  --ck-text-muted: #94a3b8;
+  --ck-text-dim: #64748b;
+  
+  /* Typography */
+  --font-main: 'Outfit', -apple-system, BlinkMacSystemFont, sans-serif;
+  
+  /* Spacing & Radius */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+  --tap-min: 44px;
+  
+  /* Shadows */
+  --shadow-card: 0 4px 12px rgba(0, 0, 0, 0.3);
+  --shadow-modal: 0 20px 40px rgba(0, 0, 0, 0.5);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  -webkit-tap-highlight-color: transparent;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-main);
+  background: var(--ck-bg);
+  color: var(--ck-text);
+  min-height: 100dvh;
+  overflow-x: hidden;
+}
+
+#root {
+  min-height: 100dvh;
+  max-width: 480px;
+  margin: 0 auto;
+  position: relative;
+  box-shadow: 0 0 0 1px var(--ck-border);
+}
+
+button, a, [role="button"] {
+  min-height: var(--tap-min);
+  min-width: var(--tap-min);
+  cursor: pointer;
+}
+
+button:focus-visible, a:focus-visible, [role="button"]:focus-visible {
+  outline: 2px solid var(--ck-gold);
+  outline-offset: 2px;
+}
+
+/* Live indicator pulse */
+@keyframes live-pulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.7; transform: scale(1.1); }
+}
+
+.live-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--ck-live);
+  animation: live-pulse 1.5s ease-in-out infinite;
+  flex-shrink: 0;
+}
+
+/* Confetti placeholder - can be enhanced with JS */
+@keyframes celebrate-pop {
+  0% { transform: scale(0); opacity: 1; }
+  100% { transform: scale(1.5); opacity: 0; }
+}
+
+/* Skeleton loading */
+@keyframes skeleton {
+  0% { opacity: 0.5; }
+  50% { opacity: 1; }
+  100% { opacity: 0.5; }
+}
+
+.skeleton {
+  background: var(--ck-bg-elevated);
+  border-radius: var(--radius-sm);
+  animation: skeleton 1.5s ease-in-out infinite;
+}
+
+/* Safe area for notched devices */
+.safe-bottom { padding-bottom: env(safe-area-inset-bottom, 0); }
+.safe-top { padding-top: env(safe-area-inset-top, 0); }

@@ -1,0 +1,60 @@
+.create-chat-page {
+  padding-top: 16px;
+  padding-bottom: 32px;
+}
+
+.create-chat-title {
+  font-size: 1.5rem;
+  font-weight: 800;
+  margin: 0 0 8px;
+}
+
+.create-chat-desc {
+  font-size: 0.95rem;
+  color: var(--ck-text-muted);
+  margin: 0 0 24px;
+}
+
+.create-chat-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.form-label {
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-bottom: -8px;
+}
+
+.form-input {
+  width: 100%;
+  padding: 14px 16px;
+  font-size: 1rem;
+  font-family: var(--font-main);
+  background: var(--ck-bg-card);
+  border: 1px solid var(--ck-border);
+  border-radius: var(--radius-md);
+  color: var(--ck-text);
+}
+
+.form-input:focus {
+  outline: none;
+  border-color: var(--ck-primary);
+}
+
+.btn-create {
+  margin-top: 8px;
+  padding: 16px;
+  font-size: 1rem;
+  font-weight: 700;
+  border-radius: var(--radius-md);
+  border: none;
+  background: var(--ck-primary);
+  color: white;
+}
+
+.btn-create:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}

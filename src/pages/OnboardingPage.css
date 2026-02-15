@@ -1,0 +1,81 @@
+.onboarding-page {
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  text-align: center;
+}
+
+.onboarding-skip {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  background: none;
+  border: none;
+  color: var(--ck-text-muted);
+  font-size: 0.95rem;
+  font-weight: 600;
+  min-height: auto;
+  padding: 8px;
+}
+
+.onboarding-slide {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  max-width: 320px;
+}
+
+.onboarding-emoji {
+  font-size: 4rem;
+  margin-bottom: 24px;
+}
+
+.onboarding-title {
+  font-size: 1.5rem;
+  font-weight: 800;
+  margin: 0 0 16px;
+}
+
+.onboarding-body {
+  font-size: 1rem;
+  color: var(--ck-text-muted);
+  line-height: 1.6;
+  margin: 0;
+}
+
+.onboarding-dots {
+  display: flex;
+  gap: 8px;
+  margin: 24px 0;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--ck-bg-elevated);
+  transition: background 0.2s ease;
+}
+
+.dot.active {
+  background: var(--ck-primary);
+  width: 24px;
+  border-radius: 4px;
+}
+
+.onboarding-next {
+  width: 100%;
+  max-width: 320px;
+  padding: 16px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  border-radius: var(--radius-md);
+  border: none;
+  background: var(--ck-primary);
+  color: white;
+}

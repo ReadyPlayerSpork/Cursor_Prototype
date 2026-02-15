@@ -1,0 +1,87 @@
+.king-status-page {
+  padding-top: 16px;
+  padding-bottom: 32px;
+}
+
+.king-hero {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.king-crown {
+  font-size: 3rem;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.king-title {
+  font-size: 1.75rem;
+  font-weight: 800;
+  margin: 0 0 4px;
+}
+
+.king-subtitle {
+  font-size: 0.95rem;
+  color: var(--ck-text-muted);
+  margin: 0;
+}
+
+.king-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  margin-bottom: 28px;
+}
+
+.king-stat-card {
+  background: var(--ck-bg-card);
+  border-radius: var(--radius-lg);
+  padding: 20px;
+  border: 1px solid var(--ck-border);
+  text-align: center;
+}
+
+.king-stat-card.highlight {
+  background: rgba(245, 158, 11, 0.12);
+  border-color: var(--ck-gold);
+}
+
+.king-stat-value {
+  display: block;
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: var(--ck-text);
+  margin-bottom: 4px;
+}
+
+.king-stat-label {
+  font-size: 0.75rem;
+  color: var(--ck-text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.king-achievements {
+  margin-bottom: 24px;
+}
+
+.king-section-title {
+  font-size: 1.125rem;
+  font-weight: 700;
+  margin: 0 0 12px;
+}
+
+.achievement-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.achievement-item {
+  padding: 14px 16px;
+  background: var(--ck-bg-card);
+  border-radius: var(--radius-md);
+  margin-bottom: 8px;
+  border: 1px solid var(--ck-border);
+  font-weight: 600;
+}

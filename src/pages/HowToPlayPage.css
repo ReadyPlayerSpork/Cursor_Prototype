@@ -1,0 +1,48 @@
+.how-to-play-page {
+  padding-top: 16px;
+  padding-bottom: 32px;
+}
+
+.how-title {
+  font-size: 1.5rem;
+  font-weight: 800;
+  margin: 0 0 12px;
+}
+
+.how-intro {
+  font-size: 1rem;
+  color: var(--ck-text-muted);
+  margin: 0 0 28px;
+  line-height: 1.5;
+}
+
+.how-section {
+  margin-bottom: 24px;
+}
+
+.how-section-title {
+  font-size: 1.125rem;
+  font-weight: 700;
+  margin: 0 0 12px;
+}
+
+.how-list {
+  margin: 0;
+  padding-left: 20px;
+  color: var(--ck-text);
+  line-height: 1.6;
+  font-size: 0.95rem;
+}
+
+.how-list li {
+  margin-bottom: 8px;
+}
+
+.how-tutorial-link {
+  margin: -8px 0 24px;
+}
+
+.how-tutorial-link a {
+  color: var(--ck-primary);
+  font-weight: 600;
+}

@@ -1,0 +1,214 @@
+.home {
+  padding-bottom: 24px;
+}
+
+.home-section {
+  margin-bottom: 28px;
+}
+
+.section-title {
+  font-size: 1.125rem;
+  font-weight: 700;
+  margin: 0 0 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.section-title.tab-title {
+  background: var(--ck-bg-card);
+  padding: 10px 16px;
+  border-radius: var(--radius-lg);
+  display: inline-block;
+  margin-bottom: 16px;
+}
+
+.section-banner {
+  background: var(--ck-bg-elevated);
+  border-radius: var(--radius-md);
+  padding: 14px 16px;
+  margin-bottom: 12px;
+}
+
+.live-banner .section-title {
+  margin-bottom: 4px;
+}
+
+.watch-hint {
+  font-size: 0.875rem;
+  color: var(--ck-text-muted);
+  margin: 0;
+}
+
+.live-games-scroll {
+  display: flex;
+  gap: 12px;
+  overflow-x: auto;
+  padding-bottom: 8px;
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+}
+
+.live-game-card {
+  flex: 0 0 180px;
+  scroll-snap-align: start;
+  background: var(--ck-bg-card);
+  border-radius: var(--radius-lg);
+  padding: 14px;
+  border: 1px solid var(--ck-border);
+  cursor: pointer;
+  transition: transform 0.15s ease;
+}
+
+.live-game-card:active {
+  transform: scale(0.98);
+}
+
+.live-game-title {
+  font-weight: 700;
+  font-size: 0.95rem;
+  margin-bottom: 6px;
+}
+
+.live-game-score {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--ck-gold);
+  margin-bottom: 4px;
+}
+
+.live-game-watch {
+  font-size: 0.75rem;
+  color: var(--ck-text-muted);
+  margin-bottom: 8px;
+}
+
+.link-button {
+  background: none;
+  border: none;
+  color: var(--ck-primary);
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 4px 0;
+  min-height: auto;
+  text-decoration: underline;
+}
+
+.groupchat-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.groupchat-card {
+  background: var(--ck-bg-card);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 1px solid var(--ck-border);
+  cursor: pointer;
+  transition: transform 0.15s ease;
+}
+
+.groupchat-card:active {
+  transform: scale(0.98);
+}
+
+.groupchat-image {
+  height: 80px;
+  background: var(--ck-bg-elevated);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+}
+
+.groupchat-info {
+  padding: 12px;
+}
+
+.groupchat-name {
+  font-size: 0.95rem;
+  font-weight: 700;
+  margin: 0 0 4px;
+}
+
+.groupchat-desc {
+  font-size: 0.75rem;
+  color: var(--ck-text-muted);
+  margin: 0;
+}
+
+.event-filters {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+  flex-wrap: wrap;
+}
+
+.filter-pill {
+  padding: 8px 14px;
+  border-radius: var(--radius-full);
+  font-size: 0.875rem;
+  font-weight: 600;
+  background: var(--ck-bg-card);
+  border: 1px solid var(--ck-border);
+  color: var(--ck-text-muted);
+  min-height: auto;
+}
+
+.filter-pill.active {
+  background: var(--ck-primary);
+  border-color: var(--ck-primary);
+  color: white;
+}
+
+.events-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.event-card {
+  background: var(--ck-bg-card);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 1px solid var(--ck-border);
+  cursor: pointer;
+  transition: transform 0.15s ease;
+}
+
+.event-card:active {
+  transform: scale(0.98);
+}
+
+.event-card-image {
+  height: 70px;
+  background: var(--ck-bg-elevated);
+}
+
+.event-card-info {
+  padding: 12px;
+}
+
+.event-card-title {
+  font-size: 0.9rem;
+  font-weight: 700;
+  margin: 0 0 4px;
+}
+
+.event-card-meta {
+  font-size: 0.75rem;
+  color: var(--ck-text-muted);
+  margin: 0 0 8px;
+}
+
+.quick-bet-btn {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--ck-primary);
+  background: none;
+  border: none;
+  padding: 4px 0;
+  min-height: auto;
+  text-decoration: underline;
+}

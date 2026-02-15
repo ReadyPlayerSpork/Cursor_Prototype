@@ -1,0 +1,138 @@
+.menu-page {
+  padding-top: 16px;
+  padding-bottom: 32px;
+}
+
+.menu-king-hero {
+  background: linear-gradient(135deg, var(--ck-bg-card) 0%, var(--ck-bg-elevated) 100%);
+  border-radius: var(--radius-lg);
+  padding: 24px;
+  margin-bottom: 24px;
+  border: 1px solid var(--ck-border);
+}
+
+.menu-king-title {
+  font-size: 1.25rem;
+  font-weight: 800;
+  margin: 0 0 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.menu-king-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.stat-block {
+  background: var(--ck-bg);
+  border-radius: var(--radius-md);
+  padding: 12px;
+  text-align: center;
+  border: 1px solid var(--ck-border);
+}
+
+.stat-block.highlight {
+  background: rgba(245, 158, 11, 0.15);
+  border-color: var(--ck-gold);
+}
+
+.stat-value {
+  display: block;
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--ck-text);
+}
+
+.stat-label {
+  font-size: 0.7rem;
+  color: var(--ck-text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.menu-king-cta {
+  width: 100%;
+  padding: 12px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--ck-gold);
+  background: transparent;
+  color: var(--ck-gold);
+  min-height: auto;
+}
+
+.menu-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.menu-item {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 16px;
+  background: var(--ck-bg-card);
+  border: 1px solid var(--ck-border);
+  border-radius: var(--radius-md);
+  color: var(--ck-text);
+  font-family: var(--font-main);
+  text-align: left;
+  margin-bottom: 8px;
+  transition: background 0.15s ease;
+}
+
+.menu-item:active {
+  background: var(--ck-bg-elevated);
+}
+
+.menu-item-icon {
+  font-size: 1.5rem;
+  width: 40px;
+  text-align: center;
+}
+
+.menu-item-text {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.menu-item-label {
+  font-weight: 700;
+  font-size: 1rem;
+}
+
+.menu-item-desc {
+  font-size: 0.8rem;
+  color: var(--ck-text-muted);
+}
+
+.menu-item-arrow {
+  color: var(--ck-text-muted);
+  font-size: 1.25rem;
+}
+
+.menu-footer {
+  margin-top: 24px;
+  padding-top: 16px;
+  border-top: 1px solid var(--ck-border);
+}
+
+.menu-link {
+  background: none;
+  border: none;
+  color: var(--ck-primary);
+  font-size: 1rem;
+  font-weight: 600;
+  padding: 8px 0;
+  min-height: auto;
+}

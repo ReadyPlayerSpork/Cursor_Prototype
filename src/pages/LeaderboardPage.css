@@ -1,0 +1,97 @@
+.leaderboard-page {
+  padding-top: 16px;
+  padding-bottom: 32px;
+}
+
+.leaderboard-title {
+  font-size: 1.5rem;
+  font-weight: 800;
+  margin: 0 0 4px;
+}
+
+.leaderboard-desc {
+  font-size: 0.95rem;
+  color: var(--ck-text-muted);
+  margin: 0 0 20px;
+}
+
+.leaderboard-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.filter-btn {
+  padding: 10px 16px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  border-radius: var(--radius-full);
+  border: 1px solid var(--ck-border);
+  background: var(--ck-bg-card);
+  color: var(--ck-text-muted);
+  min-height: auto;
+}
+
+.filter-btn.active {
+  background: var(--ck-primary);
+  border-color: var(--ck-primary);
+  color: white;
+}
+
+.leaderboard-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.leaderboard-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px;
+  background: var(--ck-bg-card);
+  border-radius: var(--radius-md);
+  margin-bottom: 8px;
+  border: 1px solid var(--ck-border);
+}
+
+.leaderboard-card.king {
+  border-color: var(--ck-gold);
+  background: rgba(245, 158, 11, 0.08);
+}
+
+.lb-rank {
+  font-weight: 800;
+  font-size: 1.1rem;
+  color: var(--ck-text-muted);
+  min-width: 36px;
+}
+
+.lb-info {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.lb-name {
+  font-weight: 700;
+  font-size: 1rem;
+}
+
+.lb-record {
+  font-size: 0.8rem;
+  color: var(--ck-text-muted);
+}
+
+.lb-points {
+  font-weight: 700;
+  color: var(--ck-gold);
+  font-size: 1rem;
+}
+
+.lb-king {
+  font-size: 1.25rem;
+}
